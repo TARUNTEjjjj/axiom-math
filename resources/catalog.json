@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "project": "axiom-math",
   "title": "AxiomMath references",
-  "fetchedAt": "2026-12-05T11:57:21.157Z",
-  "attemptedAt": "2026-12-05T11:57:05.240Z",
+  "fetchedAt": "2026-12-06T11:54:15.105Z",
+  "attemptedAt": "2026-12-06T11:53:58.597Z",
   "status": "live",
   "errors": [],
   "excludedSeeds": [],
@@ -43,11 +43,11 @@
       ],
       "stars": 1018,
       "forks": 54,
-      "pushedAt": "2026-12-05T11:44:17.000Z",
+      "pushedAt": "2026-12-06T11:12:23.000Z",
       "license": null,
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -83,20 +83,20 @@
         "symbolic-computation",
         "symbolic-numerics"
       ],
-      "stars": 1706,
+      "stars": 1707,
       "forks": 281,
-      "pushedAt": "2026-12-05T11:49:35.000Z",
+      "pushedAt": "2026-12-06T09:17:15.000Z",
       "license": null,
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:computer-algebra"
       ],
       "score": 56.16,
-      "reason": "Exact and symbolic mathematics resource; 1706 GitHub stars."
+      "reason": "Exact and symbolic mathematics resource; 1707 GitHub stars."
     },
     {
       "id": 224485143,
@@ -126,17 +126,17 @@
       ],
       "stars": 831,
       "forks": 79,
-      "pushedAt": "2026-12-04T21:07:07.000Z",
+      "pushedAt": "2026-12-06T11:20:55.000Z",
       "license": "MIT",
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:computer-algebra"
       ],
-      "score": 54.58,
+      "score": 54.6,
       "reason": "Exact and symbolic mathematics resource; 831 GitHub stars."
     },
     {
@@ -160,13 +160,13 @@
       "license": null,
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:computer-algebra"
       ],
-      "score": 53.64,
+      "score": 53.62,
       "reason": "Exact and symbolic mathematics resource; 540 GitHub stars."
     },
     {
@@ -194,7 +194,7 @@
       "license": "Apache-2.0",
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -230,13 +230,13 @@
       "license": "GPL-3.0",
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:computer-algebra"
       ],
-      "score": 47.67,
+      "score": 47.66,
       "reason": "Exact and symbolic mathematics resource; 502 GitHub stars."
     },
     {
@@ -267,7 +267,7 @@
       "license": "Apache-2.0",
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -286,21 +286,21 @@
         "computer-algebra",
         "math"
       ],
-      "stars": 1430,
+      "stars": 1431,
       "forks": 320,
       "pushedAt": "2026-12-03T17:37:38.000Z",
       "license": null,
       "category": "exact",
       "sourceQuery": "repo:symengine/symengine",
-      "fetchedAt": "2026-12-05T11:57:10.676Z",
+      "fetchedAt": "2026-12-06T11:54:04.364Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:computer-algebra",
         "repo:symengine/symengine"
       ],
-      "score": 40.73,
-      "reason": "Exact and symbolic mathematics resource; 1430 GitHub stars."
+      "score": 40.7,
+      "reason": "Exact and symbolic mathematics resource; 1431 GitHub stars."
     },
     {
       "id": 31270208,
@@ -317,20 +317,20 @@
         "mathematics",
         "representation-theory"
       ],
-      "stars": 1029,
-      "forks": 197,
-      "pushedAt": "2026-12-05T11:41:23.000Z",
+      "stars": 1031,
+      "forks": 199,
+      "pushedAt": "2026-12-05T23:37:44.000Z",
       "license": "GPL-2.0",
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:computer-algebra"
       ],
-      "score": 40.06,
-      "reason": "Exact and symbolic mathematics resource; 1029 GitHub stars."
+      "score": 40.05,
+      "reason": "Exact and symbolic mathematics resource; 1031 GitHub stars."
     },
     {
       "id": 54584318,
@@ -358,13 +358,13 @@
       "license": "MIT",
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:computer-algebra"
       ],
-      "score": 36.39,
+      "score": 36.38,
       "reason": "Exact and symbolic mathematics resource; 1001 GitHub stars."
     },
     {
@@ -379,13 +379,13 @@
         "python",
         "science"
       ],
-      "stars": 15164,
-      "forks": 5811,
-      "pushedAt": "2026-12-05T08:30:29.000Z",
+      "stars": 15168,
+      "forks": 5814,
+      "pushedAt": "2026-12-06T07:05:39.000Z",
       "license": null,
       "category": "exact",
       "sourceQuery": "repo:sympy/sympy",
-      "fetchedAt": "2026-12-05T11:57:08.328Z",
+      "fetchedAt": "2026-12-06T11:54:01.883Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -393,7 +393,7 @@
         "repo:sympy/sympy"
       ],
       "score": 30.9,
-      "reason": "Exact and symbolic mathematics resource; 15164 GitHub stars."
+      "reason": "Exact and symbolic mathematics resource; 15168 GitHub stars."
     },
     {
       "id": 3086366,
@@ -414,13 +414,13 @@
       "license": "LGPL-3.0",
       "category": "exact",
       "sourceQuery": "topic:computer-algebra",
-      "fetchedAt": "2026-12-05T11:57:05.962Z",
+      "fetchedAt": "2026-12-06T11:53:59.495Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:computer-algebra"
       ],
-      "score": 24.14,
+      "score": 24.11,
       "reason": "Exact and symbolic mathematics resource; 689 GitHub stars."
     },
     {
@@ -446,20 +446,20 @@
         "search",
         "sort"
       ],
-      "stars": 34948,
-      "forks": 7919,
-      "pushedAt": "2026-12-04T03:31:11.000Z",
+      "stars": 34951,
+      "forks": 7924,
+      "pushedAt": "2026-12-05T15:22:25.000Z",
       "license": "MIT",
       "category": "algorithms",
       "sourceQuery": "repo:TheAlgorithms/C-Plus-Plus",
-      "fetchedAt": "2026-12-05T11:57:18.802Z",
+      "fetchedAt": "2026-12-06T11:54:12.725Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "repo:TheAlgorithms/C-Plus-Plus"
       ],
-      "score": 92.68,
-      "reason": "Algorithms in C++ resource; 34948 GitHub stars."
+      "score": 92.69,
+      "reason": "Algorithms in C++ resource; 34951 GitHub stars."
     },
     {
       "id": 22197389,
@@ -480,21 +480,21 @@
         "programming-contests",
         "translation"
       ],
-      "stars": 11587,
+      "stars": 11593,
       "forks": 2203,
       "pushedAt": "2026-11-22T17:50:11.000Z",
       "license": "CC-BY-SA-4.0",
       "category": "algorithms",
       "sourceQuery": "repo:cp-algorithms/cp-algorithms",
-      "fetchedAt": "2026-12-05T11:57:21.157Z",
+      "fetchedAt": "2026-12-06T11:54:15.105Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++",
         "repo:cp-algorithms/cp-algorithms"
       ],
-      "score": 89.98,
-      "reason": "Algorithms in C++ resource; 11587 GitHub stars."
+      "score": 89.96,
+      "reason": "Algorithms in C++ resource; 11593 GitHub stars."
     },
     {
       "id": 200492112,
@@ -517,20 +517,20 @@
         "problems",
         "trie"
       ],
-      "stars": 6425,
-      "forks": 1200,
-      "pushedAt": "2026-12-04T16:49:29.000Z",
+      "stars": 6426,
+      "forks": 1199,
+      "pushedAt": "2026-12-05T16:49:36.000Z",
       "license": "MIT",
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
       "score": 89.02,
-      "reason": "Algorithms in C++ resource; 6425 GitHub stars."
+      "reason": "Algorithms in C++ resource; 6426 GitHub stars."
     },
     {
       "id": 24677392,
@@ -556,20 +556,20 @@
         "triangulation",
         "voronoi-diagram"
       ],
-      "stars": 6153,
+      "stars": 6155,
       "forks": 1647,
-      "pushedAt": "2026-12-04T17:09:30.000Z",
+      "pushedAt": "2026-12-05T17:30:51.000Z",
       "license": null,
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
-      "score": 88.92,
-      "reason": "Algorithms in C++ resource; 6153 GitHub stars."
+      "score": 88.93,
+      "reason": "Algorithms in C++ resource; 6155 GitHub stars."
     },
     {
       "id": 152631182,
@@ -592,20 +592,20 @@
         "modern-cpp",
         "python"
       ],
-      "stars": 6094,
+      "stars": 6095,
       "forks": 1834,
       "pushedAt": "2026-12-03T14:32:34.000Z",
       "license": "MIT",
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
-      "score": 88.87,
-      "reason": "Algorithms in C++ resource; 6094 GitHub stars."
+      "score": 88.85,
+      "reason": "Algorithms in C++ resource; 6095 GitHub stars."
     },
     {
       "id": 279067598,
@@ -621,20 +621,20 @@
         "interview-ds-algo",
         "leetcode"
       ],
-      "stars": 5386,
+      "stars": 5391,
       "forks": 2176,
-      "pushedAt": "2026-12-05T02:27:56.000Z",
+      "pushedAt": "2026-12-05T16:55:35.000Z",
       "license": null,
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
-      "score": 88.65,
-      "reason": "Algorithms in C++ resource; 5386 GitHub stars."
+      "score": 88.64,
+      "reason": "Algorithms in C++ resource; 5391 GitHub stars."
     },
     {
       "id": 120571700,
@@ -658,13 +658,13 @@
       "license": "MIT",
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
-      "score": 87.63,
+      "score": 87.61,
       "reason": "Algorithms in C++ resource; 3975 GitHub stars."
     },
     {
@@ -688,17 +688,17 @@
       ],
       "stars": 3182,
       "forks": 572,
-      "pushedAt": "2026-12-03T19:33:40.000Z",
+      "pushedAt": "2026-12-06T09:38:48.000Z",
       "license": "MIT",
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
-      "score": 87.47,
+      "score": 87.51,
       "reason": "Algorithms in C++ resource; 3182 GitHub stars."
     },
     {
@@ -729,11 +729,11 @@
       ],
       "stars": 1555,
       "forks": 382,
-      "pushedAt": "2026-12-05T06:29:18.000Z",
+      "pushedAt": "2026-12-06T07:01:47.000Z",
       "license": "MIT",
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -767,13 +767,13 @@
       "license": "BSL-1.0",
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
-      "score": 85.86,
+      "score": 85.84,
       "reason": "Algorithms in C++ resource; 2299 GitHub stars."
     },
     {
@@ -792,13 +792,13 @@
       "license": null,
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
-      "score": 85.74,
+      "score": 85.73,
       "reason": "Algorithms in C++ resource; 6198 GitHub stars."
     },
     {
@@ -833,13 +833,13 @@
       "license": "Apache-2.0",
       "category": "algorithms",
       "sourceQuery": "topic:algorithms language:C++",
-      "fetchedAt": "2026-12-05T11:57:16.459Z",
+      "fetchedAt": "2026-12-06T11:54:10.327Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:algorithms language:C++"
       ],
-      "score": 84.35,
+      "score": 84.32,
       "reason": "Algorithms in C++ resource; 1109 GitHub stars."
     }
   ]
