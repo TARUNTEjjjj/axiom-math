@@ -197,7 +197,7 @@ DecimalExpansion format_decimal(const axiom::math::Rational& value) {
     std::string frac;
     frac.reserve(max_digits);
 
-    for (std::size_t idx = 0; idx < max_digits && rem != 0; ++idx) {
+    while (rem != 0) {
         for (const auto& entry : seen) {
             if (entry.first == rem) {
                 const std::size_t prefix_len = entry.second;
@@ -207,7 +207,10 @@ DecimalExpansion format_decimal(const axiom::math::Rational& value) {
                 return out;
             }
         }
-        seen.emplace_back(rem, idx);
+        // A cycle may close on the last permitted digit. Inspect that
+        // remainder before deciding whether another digit is needed.
+        if (frac.size() == max_digits) break;
+        seen.emplace_back(rem, frac.size());
         const UWide scaled = static_cast<UWide>(rem) * 10U;
         const auto digit = static_cast<unsigned>(scaled / den);
         rem = static_cast<std::uint64_t>(scaled % den);

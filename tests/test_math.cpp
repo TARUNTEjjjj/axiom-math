@@ -452,6 +452,19 @@ void expression_failures() {
     require(error_position(std::string(4097, ' ')) == 4096, "input length limit offset");
     require(error_position(many_operations) == 1024, "token limit offset");
 
+    // The 64-byte decimal limit includes the sign, but excludes whitespace
+    // between the sign and the number. The error must point at the sign.
+    for (const std::string prefix : {"1 + -", "1 + - \t", "1 + +\n"}) {
+        const auto at_limit = prefix + std::string(63, '0');
+        const auto too_long = at_limit + "0";
+        requires_throw<ExpressionError>([&] { (void)evaluate(at_limit); },
+                                        "64-byte signed literal", "19 integer digits");
+        requires_throw<ExpressionError>([&] { (void)evaluate(too_long); },
+                                        "65-byte signed literal", "64-character limit");
+        require(error_position(too_long) == 4, "signed literal overflow offset");
+    }
+    expect(evaluate("-" + std::string(4093, ' ') + ".5").value, -1, 2);
+
     // Each limit is exact: valid input at the limit is accepted, and the same kind
     // of valid input one level, byte or token beyond it is rejected by that limit.
     const std::string nested_65 = std::string(65, '(') + "1" + std::string(65, ')');
@@ -539,6 +552,8 @@ void explanations() {
     expect_steps("-5", {{"-5", "-5"}});
     expect_steps("+5", {{"+5", "5"}});
     expect_steps("- 5", {{"- 5", "-5"}});
+    expect_steps("+\t.125", {{"+\t.125", "1/8"}});
+    expect_steps("- \n9223372036854775808.0", {{"- \n9223372036854775808.0", "-9223372036854775808"}});
     expect_steps("-5 * 2", {{"-5", "-5"}, {"-5 * 2", "-10"}});
     expect_steps("2 * -3", {{"-3", "-3"}, {"2 * -3", "-6"}});
     expect_steps("-9223372036854775808", {{"-9223372036854775808", "-9223372036854775808"}});

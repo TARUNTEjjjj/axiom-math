@@ -86,6 +86,19 @@ def main() -> None:
     p_dec = json.loads(subprocess.run([str(binary), "cf", "1/7", "--json"], capture_output=True, text=True, check=True).stdout)
     assert p_dec["result"]["decimal"]["text"] == "0.(142857)" and p_dec["result"]["decimal"]["period_length"] == 6
 
+    # 1/61 repeats after 60 digits. Dividing by 2**k adds a k-digit prefix,
+    # putting the closing digit just before, at, or beyond the display limit.
+    for prefix in (3, 4, 5):
+        denominator = 61 * 2**prefix
+        digits = f"{10**64 // denominator:064d}"
+        truncated = prefix + 60 > 64
+        text = digits + "..." if truncated else f"{digits[:prefix]}({digits[prefix:prefix + 60]})"
+        result = subprocess.check_output([str(binary), "cf", f"1/{denominator}", "--json"], text=True)
+        assert json.loads(result)["result"]["decimal"] == {
+            "text": "0." + text, "terminating": False,
+            "truncated": truncated, "period_length": 0 if truncated else 60,
+        }
+
     p_chk = subprocess.run([str(binary), "--json", "check", "1/2 + 1/3", "5/6"], capture_output=True, text=True, check=False)
     assert p_chk.returncode == 0 and json.loads(p_chk.stdout)["equivalent"] is True
 

@@ -145,6 +145,8 @@ Arithmetic is implemented with checked, reduced fractions and private 128-bit in
 
 ## Verification
 
+On threaded native builds, `ctest --test-dir build -R parallel-evaluation` exercises 25,000 independent exact expressions on four workers, interleaving traced and untraced evaluations with rejected inputs. It checks value, source text and error position isolation. The library and its consumers have no additional runtime dependencies.
+
 The C++ suite exercises normalization, full-width integer boundaries, decimal parsing, operator precedence, error positions, input limits and worked steps. It also checks 3,000 deterministic rational pairs against independent small-integer calculations. Assertions remain active in Release builds.
 
 The optional Python suites compare 300 generated expressions, 512 cases near

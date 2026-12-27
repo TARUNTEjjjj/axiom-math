@@ -224,14 +224,23 @@ private:
         if (!has_digits) {
             fail("A decimal literal must contain a digit.", number_begin);
         }
-        const auto literal = input_.substr(number_begin, position_ - number_begin);
         const auto value = checked(begin, [&] {
-            if (sign == '\0') {
-                return Rational::from_decimal(literal);
+            // An adjacent sign is already part of the source slice. Keep it
+            // during conversion so the minimum signed integer remains valid.
+            if (sign == '\0' || number_begin == begin + 1) {
+                return Rational::from_decimal(input_.substr(begin, position_ - begin));
             }
-            std::string signed_literal(1, sign);
-            signed_literal.append(literal);
-            return Rational::from_decimal(signed_literal);
+
+            // Only a sign separated by whitespace needs a contiguous copy.
+            // Bound it by from_decimal's literal limit, including the sign.
+            char joined[64];
+            const auto length = position_ - number_begin;
+            if (length >= sizeof joined) {
+                fail("decimal literal exceeds the 64-character limit", begin);
+            }
+            joined[0] = sign;
+            input_.copy(joined + 1, length, number_begin);
+            return Rational::from_decimal({joined, length + 1});
         });
         return {value, begin, position_};
     }
